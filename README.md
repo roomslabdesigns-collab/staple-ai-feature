@@ -1,5 +1,7 @@
 # Staple AI feature concept: turning repeated force-accepts into rules
 
+**▶ Live demo: https://roomslabdesigns-collab.github.io/staple-ai-feature/** (best on a desktop screen, 1280×720 or larger)
+
 > **Unofficial concept.** I built this prototype on my own to explore a feature idea. I'm not affiliated with Staple AI, and this is not Staple AI's code or product. The logo is a placeholder, and every name, invoice and number in it is made up.
 
 This is a front-end prototype of a **Reconcile details** screen for matching invoices, purchase orders and delivery orders. It is styled after the newer dark-teal look in Staple AI's public product videos. On top of that screen it adds one idea:
@@ -69,6 +71,10 @@ npm run dev
 ```
 
 Then open the address Vite prints, usually http://localhost:5173. It is laid out for desktop screens and tested at 1280×720 and larger.
+
+### Deployment
+
+Every push to `main` builds the site and publishes it to GitHub Pages through [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). Production builds use the base path `/staple-ai-feature/` (set in [`vite.config.ts`](vite.config.ts)).
 
 ## Tech
 
